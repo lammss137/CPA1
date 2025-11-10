@@ -20,11 +20,14 @@ public class CPA1 {
         else grade = 'F';
 
         System.out.println("--- Student Grade Report ---");
-        System.out.println("Name      : " + name);
-        System.out.println("StudentID : " + ID);
-        System.out.println("Course    : " + course);
-        System.out.println("Total     : " + total);
-        System.out.println("Average   : " + average);
-        System.out.println("Grade     : " + grade);
+        System.out.println("NAME            : " + name);
+        System.out.println("STUDENT ID      : " + ID);
+        System.out.println("COURSE          : " + course);
+        System.out.println("ASSIGNMENT 1    : " + ASSIGNMENT1);
+        System.out.println("ASSIGNMENT 2    : " + ASSIGNMENT2);
+        System.out.println("FINAL EXAM      : " + FINALEXAM);
+        System.out.println("TOTAL           : " + total);
+        System.out.println("AVERAGE         : " + average);
+        System.out.println("GRADE           : " + grade);
     }
 }
